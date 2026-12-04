@@ -1,4 +1,4 @@
-(https://github.com/user-attachments/files/35864412/README.1.md)<div align="center">
+<div align="center">
 
 # TikTok Repost Cleaner
 
