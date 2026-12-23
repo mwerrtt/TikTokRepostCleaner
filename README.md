@@ -1,20 +1,14 @@
-<div align="center">
+<p align="center"><img src="assets/banner.svg" width="100%" alt="TikTok Repost Cleaner: Clear every TikTok repost in one go / TikTok repostlarını tek seferde sil"></p>
 
-# TikTok Repost Cleaner
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-0a0f24?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/No_installation-0a0f24?style=flat-square&logo=googlechrome&logoColor=white" alt="No installation">
+  <img src="https://img.shields.io/badge/Unofficial-0a0f24?style=flat-square" alt="Unofficial">
+</p>
 
-**Clean your reposts. Take back your profile.**
-
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-![Browser-based](https://img.shields.io/badge/Browser-No%20installation-24292f?style=flat-square)
-![Unofficial](https://img.shields.io/badge/TikTok-Unofficial-FE2C55?style=flat-square)
-
-[English](#overview) · [Türkçe](#türkçe) · [Source code](./code)
-
-</div>
-
----
-
-## Overview
+<p align="center">
+  <a href="#quick-start">Quick start</a> · <a href="#how-it-works">How it works</a> · <a href="#limitations">Limitations</a> · <a href="./code">Source code</a> · <a href="#türkçe">Türkçe</a>
+</p>
 
 TikTok Repost Cleaner is a lightweight JavaScript utility for removing reposts from your currently signed-in TikTok account. It runs directly in the browser without extensions, dependencies or an external server.
 
@@ -81,19 +75,9 @@ The script reads account context from the current TikTok page and sends same-ori
 - The counter reflects responses interpreted as successful, not independent verification of each removal. Refresh your profile and verify the results manually.
 - Respect platform restrictions and stop if requested. Use only on your own account and in accordance with applicable TikTok terms.
 
-## Repository structure
-
-```text
-reposdelete/
-├── code        # Browser JavaScript source
-└── README.md   # Documentation
-```
-
 ## Feedback
 
-Report bugs or suggestions through [GitHub Issues](https://github.com/mwerrtt/reposdelete/issues). Never include session cookies, tokens or other private account information.
-
----
+Report bugs or suggestions through [GitHub Issues](https://github.com/mwerrtt/TikTokRepostCleaner/issues). Never include session cookies, tokens or other private account information.
 
 ## Türkçe
 
@@ -113,11 +97,4 @@ Report bugs or suggestions through [GitHub Issues](https://github.com/mwerrtt/re
 
 ---
 
-<div align="center">
-
-Developed by [mwerrtt](https://github.com/mwerrtt)
-
-Independent project · Not affiliated with TikTok
-
-</div>
-
+<p align="center"><sub>An independent project, not affiliated with TikTok.</sub></p>
